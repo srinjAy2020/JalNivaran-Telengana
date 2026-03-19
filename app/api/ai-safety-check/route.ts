@@ -36,7 +36,7 @@ Provide a helpful, concise response about safety and water-logging conditions. I
 Keep responses under 150 words and be conversational yet professional.`
 
     // Call Gemini API
-    const apiKey = process.env.GEMINI_API_KEY || "AIzaSyCnXv2Pt2WIDv0FPH-SR_AXycD03JK4N2k"
+    const apiKey = process.env.GEMINI_API_KEY
     const response = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`,
       {
